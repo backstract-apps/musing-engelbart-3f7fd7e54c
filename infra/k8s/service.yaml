@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: musing-engelbart-3f7fd7e54c-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: musing-engelbart-3f7fd7e54c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
